@@ -1,5 +1,6 @@
 # Winestore
 WineStore  is an online shop that allows consumers to order  bottles of wine.
+
 This specification is not complete, a temporary, style-less website design is being used while functionality is being tested.
 
 ## User Profiles
