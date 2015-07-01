@@ -14,3 +14,11 @@ These users are potential users to keep in mind when designing the site. Testing
 **Francesca** is a sales and marketing representative for WineStore who is responsible for following up customer questions and updating the content of the wine description and winery information. She also has authority to offer customers discounts at her discretion. Francesca also orders stock from wineries. She likes to be prepared, and that means being able to see things in great detail.
 
 **Morgan** works at the WineStore warehouse. His job involves receiving customer orders and preparing the wine for shipping, monitoring inventory levels and letting Francesca know when they are running low on a particular wine. He appreciates simplicity: he can adapt to technology that fits the purpose, but if it’s too confusing he would rather go back to sending emails back and forth with Francesca. He still uses a late 90s Nokia phone and drives a VW Combi.
+
+## Pages
+### Search page (search.php)
+Default entry to site. Includes a form that allows users to search by various search criteria.
+### Answer page (answer.php)
+Processes POST requests from Search page. Does not output html - redirect to Results page.
+### Results page (results.php)
+Displays search results from Answer page with appropriate formatting.
